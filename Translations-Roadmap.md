@@ -1,6 +1,9 @@
-Some things to do, and ideas for potential features:
+Upcoming features and ideas for improvement:
 
-* Release it
+* Move intensive operations (order submission, importing, publishing) to Craft background tasks
+* General performance improvements
+
+***
 
 Brought to you by [Acclaro](http://www.acclaro.com/)
 
