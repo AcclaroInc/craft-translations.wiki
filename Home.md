@@ -1,4 +1,4 @@
-Welcome to the craft-translations wiki! Follow the links below to get started.
+Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Overview](Overview)
 
