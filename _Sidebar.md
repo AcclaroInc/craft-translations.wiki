@@ -1,8 +1,8 @@
-###[Home](Home)	 
+### [Home](Home)	 
 
-###[Overview](Overview)
+### [Overview](Overview)
 
-###[Getting Started](Getting-Started)	
+### [Getting Started](Getting-Started)	
 
 [Translators](Translators)	
 
