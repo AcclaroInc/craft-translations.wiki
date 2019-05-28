@@ -9,6 +9,8 @@ Before creating translations, you'll want to make sure you have some sites setup
 ![Sections](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/sections.png)
 Now that you have your sites setup, ensure that they are enabled for the Sections you want to target.
 
+***Note: You must have the "Propagate entries across all enabled sites" enabled in order for Entry drafts to be created in target sites***
+
 ## Fields
 ![Translation Method Option](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/translation_method.png)
 
