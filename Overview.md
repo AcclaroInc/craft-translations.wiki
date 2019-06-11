@@ -14,5 +14,5 @@
 
 **Get started** We offer a 30 day money back guarantee for the software plugin purchase if you are not satisfied. 
 
-**Please note** that Acclaro's human translation services are not included with the plugin software license purchase, but bulk volume content translation discounts are available to our plugin customers.
+_**Please note**_ that Acclaro's human translation services are not included with the plugin software license purchase, but bulk volume content translation discounts are available to our plugin customers.
 
