@@ -6,7 +6,7 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Configuring Translator Services](Configuring-Translator-Services)	
 
-1. [Creating an Order](Creating-an-Order)
+1. [Creating Translation Orders](Creating-Translation-Orders)
 
 1. [Publishing Translations](Publishing-Translations)
 
