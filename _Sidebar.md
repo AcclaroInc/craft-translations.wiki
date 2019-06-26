@@ -12,4 +12,4 @@
 
 [Common FAQs](Common-FAQs)
 
-[Translations Roadmap](Translations-Roadmap)
+[Reporting Issues, Plugin Roadmap & User Feedback](Reporting-Issues,-Plugin-Roadmap-&-User-Feedback)
