@@ -1,4 +1,4 @@
-_[THIS PAGE IS CURRENTLY UNDER CONSTRUCTION]_
+**_[THIS PAGE IS CURRENTLY UNDER CONSTRUCTION]_**
 
 Prior to starting formal translation projects, Acclaro recommends the following checks to make sure that on translation imports all the expected content is indeed translated.
 
