@@ -12,4 +12,4 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [FAQs](FAQs)
 
-1. [Reporting-Issues,-Plugin-Roadmap-&-User-Feedback](Reporting-Issues,-Plugin-Roadmap-&-User-Feedback)
+1. [Reporting Issues, Plugin Roadmap & User Feedback](Reporting-Issues,-Plugin-Roadmap-&-User-Feedback)
