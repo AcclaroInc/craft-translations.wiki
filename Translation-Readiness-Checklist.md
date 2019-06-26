@@ -1,0 +1,8 @@
+Prior to starting formal translation projects, Acclaro recommends the following checks to make sure that on translation imports all the expected content is indeed translated.
+
+* Perform a system backup 
+* Install the plugin (preferably to a staging site first) and confirm there are no errors
+* Check field settings to ensure translation flags are properly set
+* Check section settings to ensure translation flags are properly set 
+* Check 3rd party content plugins installed and verify if plugin supports them
+* Export a page of each section type, and import the source as target, then see if any content is missing from the translation
