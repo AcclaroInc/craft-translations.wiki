@@ -1,15 +1,16 @@
-[Home](Home)
-	 
+
 [Overview](Overview)
 
 [Getting Started](Getting-Started)	
 
-[Translators](Translators)	
+[Configuring Translator Services](Configuring-Translator-Services)	
 
-[Creating an Order](Creating-an-Order)
+[Creating Translation Orders](Creating-Translation-Orders)
 
 [Publishing Translations](Publishing-Translations)
 
-[Common FAQs](Common-FAQs)
+[FAQs](FAQs)
 
 [Reporting Issues, Plugin Roadmap & User Feedback](Reporting-Issues,-Plugin-Roadmap-&-User-Feedback)
+
+[Translation Readiness Checklist](Translation-Readiness-Checklist)
