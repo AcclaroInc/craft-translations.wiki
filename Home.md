@@ -12,4 +12,4 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Common FAQs](Common-FAQs)
 
-1. [Translations Roadmap](Translations-Roadmap)
+1. [Translations Roadmap & User Feedback](Translations-Roadmap)
