@@ -15,3 +15,5 @@ Welcome to the Translations wiki! Follow the links below to get started.
 1. [Reporting Issues, Plugin Roadmap & User Feedback](Reporting-Issues,-Plugin-Roadmap-&-User-Feedback)
 
 1. [Translation Readiness Checklist](Translation-Readiness-Checklist)
+
+1. [IMPORTANT V1.2 AND CRAFT 3.2 INFORMATION](V1_2-Craft3_2-Upgrade)
