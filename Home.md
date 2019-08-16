@@ -1,5 +1,8 @@
 Welcome to the Translations wiki! Follow the links below to get started.
 
+**IMPORTANT:** If you are upgrading from Craft 3.1 or below to Craft 3.2+ please refer to our [upgrade guide](Translations-Upgrade-Workflow-(Craft-3.1-=--3.2)) for important information
+
+## Pages
 1. [Overview](Overview)
 
 1. [Getting Started](Getting-Started)	
