@@ -3,7 +3,7 @@ Craft 3.2 introduces a [new Draft service](https://github.com/craftcms/cms/blob/
 
 We apologize for the inconvenience and did everything we could to prevent this scenario, but due to the nature of this change in Craft, we were unable to preserve existing drafts.
 
-We ***strongly*** recommend completing all existing translation orders and publishing their drafts prior to upgrading. If you're unable to complete these orders, please reference this gist which will show you how to [create a list of Entries along with their target sites](https://gist.github.com/sidedwards/f7ae8d1953c93601e7eee0a595b7382f) to help speed up the order re-creation process post upgrade.
+We ***strongly*** recommend completing all existing translation orders and publishing their drafts prior to upgrading. If you're unable to complete these orders, please reference this gist (SQL script) which will show you how to [create a list of Entries along with their target sites](https://gist.github.com/sidedwards/f7ae8d1953c93601e7eee0a595b7382f) to help speed up the order re-creation process post upgrade.
 
 ***For Acclaro Services Customers:** All previously translated content is stored in Acclaro's translation memory system and is in not impacted by this Craft update. If translation Orders need to be recreated for already translated content, let us know any help you need. Once the re-orders are submitted existing translations can be re-delivered very quickly.*
 
