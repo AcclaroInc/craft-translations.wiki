@@ -1,6 +1,6 @@
 Welcome to the Translations wiki! Follow the links below to get started.
 
-**IMPORTANT:** If you are upgrading from Craft 3.1 or below to Craft 3.2+ please refer to our [upgrade guide](Translations-Upgrade-Workflow-(Craft-3.1-=--3.2)) for important information
+**IMPORTANT:** If you are upgrading from Craft 3.1 or below to Craft 3.2+ please refer to our [upgrade guide](Translations-Upgrade-Workflow-(Craft-3.1-to-3.2-)) for important information
 
 ## Pages
 1. [Overview](Overview)
@@ -19,4 +19,4 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Translation Readiness Checklist](Translation-Readiness-Checklist)
 
-1. [Craft 3.1 to 3.2 Upgrade Workflow](Translations-Upgrade-Workflow-(Craft-3.1-=--3.2))
+1. [Craft 3.1 to 3.2 Upgrade Workflow](Translations-Upgrade-Workflow-(Craft-3.1-to-3.2-))
