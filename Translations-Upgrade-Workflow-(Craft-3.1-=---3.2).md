@@ -40,4 +40,4 @@ We ***strongly*** recommend completing all existing translation orders and publi
 **Step 5.** Recreate Orders (if applicable)
 - If there were any orders that were not completed prior to upgrading, please reference the CSV spreadsheet created above to create and submit the new orders.
 
-## Done!
+## Complete!
