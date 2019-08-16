@@ -1,5 +1,3 @@
-# Translations Upgrade Workflow (3.1 => 3.2)
-
 ### **Important Notes:**
 Craft 3.2 introduces a [new Draft service](https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md#320---2019-07-09) that allows drafts to be created for *all elements* instead of being Entry specific. Unfortunately, with this new draft service the original `draftIds` from the `entrydrafts` table are not retained. Due to this fundamental restructuring of how Craft handles its Drafts, we are unable to retain any drafts created with previous versions of the plugin.
 
