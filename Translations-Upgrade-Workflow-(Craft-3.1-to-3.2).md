@@ -1,4 +1,7 @@
-### **Important Notes:**
+## IMPORTANT MESSAGE 
+There is a known critical issue impacting v1.2.2 of the Translations Plugin whereby Translated Drafts can't be applied (ie.updated / published) without negatively impacting other multi-site corresponding Entries. Acclaro is working on a patch release that will workaround this issue by directly 'Saving' Translated Entries instead of applying Translation Drafts. This patch release should be available by mid-September. For existing Acclaro Services clients, it's recommended to stay on Craft 3.1 until the next version of the Translations Plugin is available.
+
+### **Additional Notes:**
 Craft 3.2 introduces a [new Draft service](https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md#320---2019-07-09) that allows drafts to be created for *all elements* instead of being Entry specific. Unfortunately, with this new draft service the original `draftIds` from the `entrydrafts` table are not retained. Due to this fundamental restructuring of how Craft handles its Drafts, we are unable to retain any drafts created with previous versions of the plugin.
 
 We apologize for the inconvenience and did everything we could to prevent this scenario, but due to the nature of this change in Craft, we were unable to preserve existing drafts.
