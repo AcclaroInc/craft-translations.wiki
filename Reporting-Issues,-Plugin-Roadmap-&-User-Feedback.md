@@ -6,10 +6,10 @@ When reporting issues, please remember to include any helpful items that will en
 
 ## **Plugin Roadmap**
 
-Below are upcoming version 1.2 features we are working on for a mid-summer'19 launch:
-* Better support for large orders with 50+ Entries by moving intensive operations (order submission, importing, publishing) to Craft background tasks
-* New 'Source Entry' Dashboard widget that highlights new content that regional site managers may want translated for their sites
-* 'Translation Status' column on Entry grid for easier tracking of site content that has been or may require updated translations
+Below are upcoming features we are working on future sprints:
+* Translation Quote and Review workflows
+* New 'Source Entry' Dashboard widget 
+* New 'Translation Status' column on the Entries grid
 
 ## **User Feedback**
 
