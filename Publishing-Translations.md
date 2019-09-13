@@ -1,6 +1,6 @@
-Entries can either be individually published or bulk published. We strongly recommend reviewing your entry drafts prior to publishing by clicking directly on the "Target Language(s)" link for each language.
+Translated Entries can either be individually published or bulk published. We strongly recommend reviewing your entry drafts prior to publishing by clicking directly on the "Target Site(s)" link for each language.
 
-To publish each draft individually, click on the "Target Language(s)" link and publish the page like you normally would within Craft.
+To publish each draft individually, click on the "Target Site(s)" link and publish the page like you normally would within Craft.
 
 ![Ready to publish](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/ready_to_publish.png)
 
