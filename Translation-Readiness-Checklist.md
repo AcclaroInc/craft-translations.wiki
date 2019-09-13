@@ -8,4 +8,4 @@ Prior to starting formal translation projects, Acclaro recommends the following 
 * Export a page of each section type, and import the source as target, then see if any content is missing from the translation
 * If you are using Acclaro's Translation Services, plan a round trip delivery with pseudo-translation with your dedicated Acclaro project manager 
 
-For additional assistance with 'Translation Readiness' contact [Acclaro](mailto: support@acclaro.com).
+For additional assistance with 'Translation Readiness' contact [Acclaro](support@acclaro.com) to discuss available options.
