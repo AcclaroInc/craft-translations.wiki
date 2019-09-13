@@ -8,3 +8,4 @@ Prior to starting formal translation projects, Acclaro recommends the following 
 * Check section settings to ensure translation flags are properly set 
 * Check 3rd party content plugins installed and verify if plugin supports them
 * Export a page of each section type, and import the source as target, then see if any content is missing from the translation
+* If you are using Acclaro's Translation Services, plan a round trip delivery with pseudo-translation with your dedicated Acclaro project manager 
