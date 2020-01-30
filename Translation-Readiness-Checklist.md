@@ -3,6 +3,7 @@ Prior to starting formal translation projects, Acclaro recommends the following 
 * Perform a system backup 
 * Install the plugin (preferably to a staging site first) and confirm there are no errors
 * Navigate to the Settings page under Translations in the sidebar menu and verify requirements are met
+![Ready to publish](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/settings_page.png)
 * Check field settings to ensure translation flags are properly set
 * Check section settings to ensure translation flags are properly set 
 * Check 3rd party content plugins installed and verify if the plugin supports them
