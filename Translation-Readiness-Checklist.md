@@ -1,6 +1,7 @@
 Prior to starting formal translation projects, Acclaro recommends the following checks to make sure that on translation imports all the expected content is indeed translated.
 
-* Perform a system backup 
+* Perform a database backup
+![Ready to publish](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/database_backup.png)
 * Install the plugin (preferably to a staging site first) and confirm there are no errors
 * Navigate to the Settings page under Translations in the sidebar menu and verify requirements are met
 ![Ready to publish](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/settings_page.png)
