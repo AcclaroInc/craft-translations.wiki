@@ -14,8 +14,9 @@ Now that you have your sites setup, ensure that they are enabled for the Section
 ## Fields
 ![Translation Method Option](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/translation_method.png)
 
-Finally, for each field that you want translated, make sure you have that fields *Translation Method* enabled.
+Finally, for each field that you want to be translated, make sure you have that fields *Translation Method* enabled.
 
-For Matrix blocks, you'll generally want to enable *Manage blocks on a per-site basis*. Don't forget to enable the translation method for sub-fields!
+## Nested Fields
+For nested blocks, you'll generally want to *Save blocks to all sites the owner element is saved in*. Don't forget to enable the translation method for sub-fields!
 
 ![Matrix field option](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/matrix_field_option.png)
