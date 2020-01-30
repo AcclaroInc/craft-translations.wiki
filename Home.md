@@ -1,6 +1,6 @@
 Welcome to the Translations wiki! Follow the links below to get started.
 
-**IMPORTANT:** If you are upgrading from Craft 3.0 or 3.1 to Craft 3.2+ please refer to our [upgrade guide](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2)) for important information
+> **IMPORTANT:** If you are upgrading from Craft 3.0 or 3.1 to Craft 3.2+ please refer to our [upgrade guide](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2)) for important information
 
 ## Pages
 1. [Overview](Overview)
