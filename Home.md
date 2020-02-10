@@ -7,6 +7,8 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Getting Started](Getting-Started)	
 
+1. [User Permissions](User-Permissions)
+
 1. [Configuring Translator Services](Configuring-Translator-Services)	
 
 1. [Creating Translation Orders](Creating-Translation-Orders)
