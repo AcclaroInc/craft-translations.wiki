@@ -1,2 +1,2 @@
 As of `v1.3.0`, you have the ability to set granular user permissions. Please refer to the list below for descriptions of each permission.
-![User permissions](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/user_permissions.png)
+![User permissions](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/permissions.png)
