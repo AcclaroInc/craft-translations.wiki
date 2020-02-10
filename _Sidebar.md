@@ -1,9 +1,11 @@
 
 [Overview](Overview)
 
-[Getting Started](Getting-Started)	
+[Getting Started](Getting-Started)
 
-[Configuring Translator Services](Configuring-Translator-Services)	
+[User Permissions](User-Permissions)
+
+[Configuring Translator Services](Configuring-Translator-Services)
 
 [Creating Translation Orders](Creating-Translation-Orders)
 
