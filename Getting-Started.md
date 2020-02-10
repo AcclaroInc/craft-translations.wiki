@@ -1,20 +1,24 @@
 Prior to installing Translations for Craft, it's strongly recommended that you backup your site.
 
+## Translation Settings
+After installing the plugin, please review the Settings page to ensure your site meets all the basic requirements
+![Settings](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/settings_page.png)
+
 ## Sites
 ![Sites](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/sites.png)
 
-Before creating translations, you'll want to make sure you have some sites setup. Sites can be added by going to Settings > Sites > New Site. For more information on Sites, view Craft's documentation [here](https://docs.craftcms.com/v3/sites.html).
+Before creating translations, you'll want to make sure you have your Sites setup. Sites can be added by going to Settings > Sites > New Site. For more information on Sites, view Craft's documentation [here](https://docs.craftcms.com/v3/sites.html).
 
 ## Sections
 ![Sections](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/sections.png)
-Now that you have your sites setup, ensure that they are enabled for the Sections you want to target.
+Now that you have your Sites setup, ensure that they are enabled for the Sections you want to target.
 
 ***Note: You must have the "Propagate entries across all enabled sites" enabled in order for Entry drafts to be created in target sites***
 
 ## Fields
 ![Translation Method Option](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/translation_method.png)
 
-Finally, for each field that you want to be translated, make sure you have that fields *Translation Method* enabled.
+Finally, for each field that you want to be translated, make sure you have that fields' *Translation Method* enabled.
 
 ## Nested Fields
 For nested blocks, you'll generally want to *Save blocks to all sites the owner element is saved in*. Don't forget to enable the translation method for sub-fields!
