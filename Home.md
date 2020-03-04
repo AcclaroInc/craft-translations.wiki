@@ -21,4 +21,4 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Translation Readiness Checklist](Translation-Readiness-Checklist)
 
-1. [Craft 3.1 to 3.2 Upgrade Workflow](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2))
+1. [Craft 3.1 to 3.2+ Upgrade Workflow](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2))
