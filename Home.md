@@ -1,6 +1,6 @@
 Welcome to the Translations wiki! Follow the links below to get started.
 
-## Pages
+## Translation Plugin Pages
 1. [Overview](Overview)
 
 1. [Getting Started](Getting-Started)	
@@ -21,6 +21,8 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 1. [Craft 3.1 to 3.2+ Upgrade Workflow](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2))
 
-1. [Craft 2 -> Craft 3 Full Site Upgrade Assistance](https://github.com/AcclaroInc/craft-translations/wiki/Craft-2----Craft-3-Site-Upgrade-Assistance)
-
 > **IMPORTANT:** If you are upgrading from Craft 3.0 or 3.1 to Craft 3.2+ please refer to our [upgrade guide](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2)) for important information
+
+***
+## Acclaro Services Information
+1. [Craft 2 -> Craft 3 Full Site Upgrade Assistance](https://github.com/AcclaroInc/craft-translations/wiki/Craft-2----Craft-3-Site-Upgrade-Assistance)
