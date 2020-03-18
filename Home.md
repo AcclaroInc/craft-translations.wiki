@@ -29,5 +29,5 @@ If you have a Craft 2 site and are in need of development support to upgrade you
 
 ***
 ## Acclaro Translation Services
-Acclaro offers translation services supported by dedicated project managers and professionally trained linguists across 100+ languages. If you need any assistance with content translations for your Craft site please contact 'sales@acclaro.com'.  You may also learn more about our services from our [acclaro.com corporate website.](https://www.acclaro.com/services/website-translation/). 
+Acclaro offers translation services supported by dedicated project managers and professionally trained linguists across 100+ languages. If you need any assistance with content translations for your Craft site please contact: _sales@acclaro.com_.  You may also learn more about our services from our [acclaro.com corporate website.](https://www.acclaro.com/services/website-translation/). 
 
