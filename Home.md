@@ -24,7 +24,7 @@ Welcome to the Translations wiki! Follow the links below to get started.
 > **IMPORTANT:** If you are upgrading from Craft 3.0 or 3.1 to Craft 3.2+ please refer to our [upgrade guide](https://github.com/AcclaroInc/craft-translations/wiki/Translations-Upgrade-Workflow-(Craft-3.1-to-3.2)) for important information
 
 ***
-## Acclaro Digital Content Development Services
+## Acclaro Digital Services
 If you have a Craft 2 site and are in need of development support to upgrade your entire site to Craft 3, please let us know how we can help.  Contact _sales@acclaro.com_. Our digital consulting process will start with a discovery call to understand your site's upgrade requirements, after which we will propose best next steps. Typical enterprise site upgrade projects can be completed within 2-3 weeks.
 
 ***
