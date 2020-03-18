@@ -1,6 +1,6 @@
 Welcome to the Translations wiki! Follow the links below to get started.
 
-## Translation Plugin Pages
+## Translation Plugin Guide
 1. [Overview](Overview)
 
 1. [Getting Started](Getting-Started)	
@@ -25,4 +25,7 @@ Welcome to the Translations wiki! Follow the links below to get started.
 
 ***
 ## Acclaro Services Information
+
+1. Acclaro offers translation services supported by dedicated project managers and professionally trained linguists across 100+ languages. If you need any assistance with content translations for your Craft site please contact 'sales@acclaro.com'.  You may also learn more on our [acclaro.com corporate website.](https://www.acclaro.com/services/website-translation/). 
+
 1. [Craft 2 -> Craft 3 Full Site Upgrade Assistance](https://github.com/AcclaroInc/craft-translations/wiki/Craft-2----Craft-3-Site-Upgrade-Assistance)
