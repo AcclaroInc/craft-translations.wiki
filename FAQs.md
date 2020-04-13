@@ -10,6 +10,12 @@
 
 ***
 
+> **Q: How do I display translated values for dropdown, multi-select, and radio fields?**
+
+**A:** In order to display translated string values for these fields, you'll need to specify the 'translations' category when using the twig `|t` filter in your templates. E.g. `'some string'|t('translations')`
+
+***
+
 > **Q: My Orders tab isn't loading and showing errors, what do I do?**
 
 **A:** Craft 3.1+ introduced [soft-deletion](https://docs.craftcms.com/v3/extend/soft-deletes.html) for Elements. If you're using v1.1.0+ of the Translations plugin Craft 3.1+ is required.
