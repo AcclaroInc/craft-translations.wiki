@@ -7,8 +7,8 @@ When reporting issues, please remember to include any helpful items that will en
 ## **Plugin Roadmap**
 
 Below are upcoming major features we are working on future sprints:
-* Translation Quote and Review workflows
-* New 'Source Entry' Dashboard widget 
+* Enhanced Translation Quote and Review workflows with contextual translation content preview capabilities
+* Single page Create Order form
 * New 'Translation Status' column on the Entries grid
 
 ## **User Feedback**
