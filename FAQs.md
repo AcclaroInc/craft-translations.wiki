@@ -22,7 +22,7 @@
 
 ***
 
-> **Q: My site has translatable fields within "non-translatable" blocks such as Matrix, Neo, Super table. When attempting to publish translated entry drafts, the target content is getting "reset" to its original content or source site content if it's a new block. What should I do?**
+> **Q: My site has translatable fields within "non-translatable" blocks such as Matrix, Neo, Super table. When attempting to publish translated entry drafts, the target content is getting "reset" to its original content or source site content. How can I fix this?**
 
 **A:**Confirm that impacted field propagation settings store blocks on a per-site basis (for global blocks) and that all fields that require translation have their translatable settings enabled including nested fields. Create new test orders, deliver test translations and review to see if the issue is resolved. The exported content should be the same as with previous orders, but this will allow the plugin to store block structures on an individual basis. A related core Craft issue to be aware of is regarding an issue with merging source changes when publishing drafts - [reference ticket](https://github.com/craftcms/cms/issues/5503). A related Neo issue is [here](https://github.com/spicywebau/craft-neo/issues/355)/ When core Craft and/or Neo publish updates, the Translations plugin team will look for potential updates to best take advantage of the enhancements. In the meantime, if you have any questions or support needs related to this topic please email to [let us know](support@acclaro.com) how we can help or open a ticket in GitHub.**
 
