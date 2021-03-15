@@ -30,9 +30,7 @@ ___
 
 ## Nested Fields & Blocks
 
-As of [v1.5.1](https://github.com/AcclaroInc/craft-translations/releases/tag/1.5.1) **all propagation methods** for nested fields are supported.
-
-For v1.5.0 and below, you will need to select the option *Only save blocks to the site they were created in*.
+You will need to select the option *Only save blocks to the site they were created in*.
 
 ![Matrix field option](https://raw.githubusercontent.com/AcclaroInc/craft-translations/master/resources/img/matrix_field_option.png)
 
